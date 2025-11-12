@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高明一對一（小班制）- 客製化高效學習</title>
+    <style>
+        /* ================================================= */
+        /* BASE & TYPOGRAPHY */
+        /* ================================================= */
+        body {
+            font-family: 'Noto Sans CJK TC', 'Microsoft JhengHei', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* ================================================= */
+        /* HEADER SECTION */
+        /* ================================================= */
+        .header {
+            background-color: #4CAF50; /* 高明綠 */
+            color: white;
+            padding: 25px 30px;
+            text-align: center;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 30px;
+        }
+
+        /* ================================================= */
+        /* TITLES & DIVIDERS */
+        /* ================================================= */
+        .section-title {
+            font-size: 1.8em;
+            color: #2e7d32; /* 深綠色 */
+            margin-top: 30px;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        .sub-section-title {
+            font-size: 1.4em;
+            color: #388e3c;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        /* ================================================= */
+        /* IMAGE & LIST STYLES */
+        /* ================================================= */
+        .image-banner {
+            /* 圖片指令在此，路徑為 images/ad_banner.jpg */
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        ul {
+            list-style: none; /* 移除預設的項目符號 */
+            padding-left: 0;
+        }
+        .bullet-point {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+        .bullet-point::before {
+            content: '✅'; /* 自訂的綠色勾勾圖示 */
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-size: 1.2em;
+        }
+
+        /* ================================================= */
+        /* TABLE STYLES */
+        /* ================================================= */
+        .table-responsive {
+            overflow-x: auto;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            vertical-align: top;
+        }
+        table th {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        /* ================================================= */
+        /* CALL TO ACTION (CTA) */
+        /* ================================================= */
+        .call-to-action {
+            background-color: #c8e6c9;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        .call-to-action h2 {
+            color: #2e7d32;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .call-to-action .btn-group a {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            margin: 10px;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .call-to-action .btn-group a:hover {
+            background-color: #388e3c;
+            transform: translateY(-2px);
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 1.1em;
+            color: #555;
+        }
+        .contact-info a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        /* ================================================= */
+        /* RESPONSIVE DESIGN */
+        /* ================================================= */
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+            }
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .content {
+                padding: 20px;
+            }
+            .call-to-action .btn-group a {
+                width: calc(100% - 20px);
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>終結大班無效聽講！高明【一對一個別教學】</h1>
+            <p>你不是不聰明，只是需要「你的專屬進度」！</p>
+        </div>
+
+        <div class="content">
+            <h2 class="section-title">告別「一起上課」的傳統大班制！</h2>
+            <p>在傳統大班課中，孩子常面臨以下困境：</p>
+            <ul>
+                <li class="bullet-point">老師趕進度，無法等待個別學生。</li>
+                <li class="bullet-point">孩子聽不懂也不敢發問，只能一路裝懂。</li>
+                <li class="bullet-point">數十雙眼睛壓力大，錯了也要假裝沒事。</li>
+            </ul>
+            <p>高明為此設計了最適合台灣學生的 【四人/兩人/一人班】！它不是廉價的「類大班」，而是高效能、以學生為中心的學習系統。</p>
+
+            <img src="images/ad_banner.jpg" alt="高明一對四小班制宣傳圖" class="image-banner">
+
+            <h2 class="section-title">高明一對一【高效學習系統】</h2>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>項目</th>
+                            <th>傳統大班制</th>
+                            <th>高明一對一</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>師生比</td>
+                            <td>1:20 ~ 1:50</td>
+                            <td>1:4 (最高)</td>
+                        </tr>
+                        <tr>
+                            <td>上課重點</td>
+                            <td>跟著「教材」進度走</td>
+                            <td>根據「個人」學習狀況調整</td>
+                        </tr>
+                        <tr>
+                            <td>學習效果</td>
+                            <td>強者恆強，弱者被犧牲</td>
+                            <td>兼顧基礎與進階，每位學生都能跟上</td>
+                        </tr>
+                        <tr>
+                            <td>學習氛圍</td>
+                            <td>老師一人講述，學生被動聽講</td>
+                            <td>互動問答多，學生主動參與學習</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 class="section-title">✨ 高明一對一 3 大優勢</h2>
+
+            <ul>
+                <li class="bullet-point">
+                    <p><strong>精準的客製化學習</strong><br>
+                    從入學檢測開始，針對每位孩子的弱點客製化教學內容。只教你「現在最需要學會」的知識點，時間運用極致高效。</p>
+                </li>
+
+                <li class="bullet-point">
+                    <p><strong>專注且安靜的讀書環境</strong><br>
+                    小班制確保教室環境安靜，學生能夠專注學習，不像大班課容易被其他同學干擾，學習效率大幅提升。</p>
+                </li>
+
+                <li class="bullet-point">
+                    <p><strong>即時發問與立即解惑</strong><br>
+                    學生不必舉手等待下課，遇到問題可隨時發問，老師能立刻提供個別指導和講解，不讓任何疑問過夜。</p>
+                </li>
+            </ul>
+
+
+            <div class="call-to-action">
+                <h2>立即預約免費試讀，讓孩子找到高效學習模式！</h2>
+                <div class="btn-group">
+                    <a href="tel:+886228085000">📞 立即來電洽詢</a>
+                    <a href="javascript:void(0);">🗺️ 前往高明淡水分校</a> 
+                </div>
+                <div class="contact-info">
+                    <p>淡水分校資訊</p>
+                    <p>地址: 淡水區民權路133號二樓 (高明淡水分校)</p>
+                    <p>電話: (02)28085000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
